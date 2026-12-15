@@ -1,3 +1,7 @@
+![](./logo.png) 
+
+ ![](./main.jpg) 
+
 # AES-256-GCM Text Encryption Tool
 
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -6,12 +10,6 @@
 [![GitHub last commit](https://img.shields.io/github/last-commit/BI3BJU/Text-encryption-tool-python)]
 
 ---
-
-## Screenshots
-
-| Main |
-| :---: |
-| ![Main](./main.jpg) |
 
 ### 📖 Introduction
 
